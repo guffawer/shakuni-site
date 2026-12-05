@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#141B2E" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="robots" content="noindex" />
+    <title>Shakuni: Chausar Dice Duel (playtest)</title>
+    <script type="module" crossorigin src="./assets/index-BvYIr0o-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DQggmbai.css">
+  </head>
+  <body>
+    <div id="app">
+      <header id="top">
+        <div class="side opp">
+          <div class="name" id="oppName">Opponent</div>
+          <div class="meta"><span class="meter" id="oppMeter"></span><span id="oppHome">0/4 home</span></div>
+        </div>
+        <div id="oppCall" class="call-chip" hidden></div>
+      </header>
+      <main id="stage"><div id="status"></div><div id="toast"></div></main>
+      <footer id="bottom">
+        <div class="side me">
+          <div class="name">You</div>
+          <div class="meta"><span class="meter" id="myMeter"></span><span id="myHome">0/4 home</span></div>
+        </div>
+        <div id="callRow">
+          <span class="lbl">Call</span>
+          <button class="callBtn" data-f="1">1</button>
+          <button class="callBtn" data-f="2">2</button>
+          <button class="callBtn" data-f="5">5</button>
+          <button class="callBtn" data-f="6">6</button>
+          <button id="jitamBtn" disabled>Jitam!</button>
+        </div>
+        <div id="throwZone">
+          <div id="ringTarget"></div>
+          <div id="ring"></div>
+          <div id="throwHint">Call a number</div>
+        </div>
+        <div id="diceRow" hidden></div>
+        <div id="tools">
+          <button id="undoBtn" disabled>Undo (ad)</button>
+          <button id="rerollBtn" disabled>Reroll (ad)</button>
+          <button id="menuBtn">Menu</button>
+        </div>
+      </footer>
+      <div id="overlay" hidden><div class="card" id="card"></div></div>
+    </div>
+  </body>
+</html>
