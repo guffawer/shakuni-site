@@ -8,8 +8,8 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="robots" content="noindex" />
     <title>Shakuni: Chausar Dice Duel (playtest)</title>
-    <script type="module" crossorigin src="./assets/index-DebuKJ6_.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BbkWhs0-.css">
+    <script type="module" crossorigin src="./assets/index-BglbuULp.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D7C7I5rS.css">
   </head>
   <body>
     <div id="app">
@@ -18,7 +18,7 @@
           <span class="token opp"></span>
           <div>
             <div class="name" id="oppName">Opponent</div>
-            <div class="meta"><span class="meter" id="oppMeter"></span><span id="oppHome">0/4 home</span></div>
+            <div class="meta"><span id="oppHome">0/4 home</span></div>
           </div>
         </div>
         <div id="oppTray" class="tray">
@@ -37,29 +37,23 @@
             <span class="token me"></span>
             <div>
               <div class="name">You</div>
-              <div class="meta"><span class="meter" id="myMeter"></span><span id="myHome">0/4 home</span></div>
+              <div class="meta"><span id="myHome">0/4 home</span></div>
             </div>
           </div>
-          <button id="jitamBtn" disabled>Jitam!</button>
-        </div>
-        <div id="callRow">
-          <span class="lbl">Call</span>
-          <button class="callBtn" data-f="1">1</button>
-          <button class="callBtn" data-f="2">2</button>
-          <button class="callBtn" data-f="5">5</button>
-          <button class="callBtn" data-f="6">6</button>
         </div>
         <div id="throwZone">
-          <div id="ringTarget"></div>
           <div id="ring"></div>
-          <div id="throwHint">Call a number</div>
+          <div id="throwHint">Flick up to throw</div>
         </div>
         <div id="diceRow" hidden>
           <div id="myDice" class="dice-big"></div>
-          <button id="passBtn" hidden>Pass</button>
+          <div class="turn-btns">
+            <button id="takeBackBtn" hidden>Take back</button>
+            <button id="passBtn" hidden>End turn</button>
+          </div>
         </div>
         <div id="tools">
-          <button id="undoBtn" disabled>Undo (ad)</button>
+          <button id="undoBtn" disabled>Undo last turn (ad)</button>
           <button id="rerollBtn" disabled>Reroll (ad)</button>
           <button id="menuBtn">Menu</button>
         </div>

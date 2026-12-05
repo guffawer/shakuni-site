@@ -1,0 +1,17 @@
+Sounds from Soundza — https://soundza.com
+=========================================
+Licensed under the Soundza Standard License: https://soundza.com/license
+Free for commercial and personal use. No attribution required. If this project is shared publicly, a link to soundza.com is appreciated, e.g. 'Sound effects: soundza.com'.
+Do not redistribute the files on their own or in a sample pack, resell them, or train AI on them.
+Files here are AAC conversions of the normalised WAVs.
+
+Sounds:
+- shake.m4a — "Dice Shake 1" — https://soundza.com/sound/dice-shake-1
+- land.m4a — "Two Dice Roll 3" — https://soundza.com/sound/two-dice-roll-3
+- hop.m4a — "Something on Wood 1" — https://soundza.com/sound/something-on-wood-1
+- tap.m4a — "Wooden Box Open" — https://soundza.com/sound/wooden-box-open
+- gasp.m4a — "Crowd Gasp" — https://soundza.com/sound/crowd-gasp
+- bass.m4a — "Big Bass Hit" — https://soundza.com/sound/big-bass-hit
+- bell.m4a — "Indian Bell Chime" — https://soundza.com/sound/indian-bell-chime
+- cheer.m4a — "Small Crowd Cheer Expression" — https://soundza.com/sound/small-crowd-cheer-expression
+- applause.m4a — "Small Crowd Applause" — https://soundza.com/sound/small-crowd-applause
